@@ -1,6 +1,6 @@
 # sunny_gen_eigensolver
 
-**Developed as part of the NVIDIA / Oak Ridge AmSC SEED collaboration**
+Developed as part of the NVIDIA / Oak Ridge AmSC SEED collaboration
 
 A batched complex Hermitian-definite generalized eigenvalue solver
 (`H u = λ S u`) for GPU, built on cuSolverDx + NVRTC. Targets the

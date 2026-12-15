@@ -1,10 +1,11 @@
 # sunny_gen_eigensolver
 
+**Developed as part of the NVIDIA / Oak Ridge AmSC SEED collaboration**
+
 A batched complex Hermitian-definite generalized eigenvalue solver
 (`H u = λ S u`) for GPU, built on cuSolverDx + NVRTC. Targets the
 spin-wave dispersion workload of [Sunny.jl](https://github.com/SunnySuite/Sunny.jl)
-on neutron-scattering-scale magnon problems. Developed as part of the
-NVIDIA / Oak Ridge AmSC SEED collaboration.
+on neutron-scattering-scale magnon problems. 
 
 The repository ships two distinct implementations of the same problem,
 sharing an NVRTC compile/cache layer and a C ABI:
